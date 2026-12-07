@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+#button-nav {
+    display: flex;
+    gap: 35px;
+    text-decoration: underline white;
+    transition: all 1s ease;
+}
+
+#accueil:hover,#vehicules:hover,#services:hover,#contact:hover {
+    text-decoration: underline rgb(207, 0, 0);
+}
+
+#login {
+    padding: 8px 25px;
+    background-color: rgb(207, 0, 0);
+    color: white;
+    border-radius: 2px;
+    transition: background-color 0.3s ease;
+}
+
+#login:hover {
+    background-color: rgb(170, 0, 0);
+}
+
+#p1 {
+    display: flex;
+    margin-top: 200px;
+    margin-left: 50px;
+}
+
+img {
+    width: 65%;
+    margin-right: 10px;
+}
+
+.yourcar {
+    color:red;
+}
+
+#p12 {
+    margin-bottom: 20px;
+}
+
+#buynow {
+    background-color: rgb(207, 0, 0);
+    color: white;
+    padding: 8px 25px;
+    border-radius: 2px;
+    transition: background-color 0.3s ease;
+    transition: all 0.3s ease
+}
+
+#buynow:hover {
+    background-color: rgb(170, 0, 0);
+    box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;
+}
+
+#nos-vehicules {
+    margin-top: 200px;
+    margin-bottom: 100px;
+    text-align: center;
+    text-decoration: underline 3px rgb(207, 0, 0);
+}
